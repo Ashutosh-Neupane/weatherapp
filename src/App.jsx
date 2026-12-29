@@ -7,7 +7,7 @@ function App() {
   useEffect(() => {
     axios
       .get(
-        "https://api.openweathermap.org/data/2.5/weather?lat=27.7172&lon=85.3240&appid=d59a3fcf4bcc4d0d0b5f818c9aa9d685&units=metric"
+        `https://api.openweathermap.org/data/2.5/weather?lat=27.7172&lon=85.3240&appid=${import.meta.env.VITE_OPENWEATHER_API_KEY}&units=metric`
       )
       .then((res) => {
         setWeather(res.data);
